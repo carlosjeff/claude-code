@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/home/carlos/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-12-18T14:18:13.448Z"
+  },
+  "caveman": {
+    "source": {
+      "source": "github",
+      "repo": "JuliusBrussee/caveman"
+    },
+    "installLocation": "/home/carlos/.claude/plugins/marketplaces/caveman",
+    "lastUpdated": "2026-11-03T00:23:41.827Z"
+  }
+}

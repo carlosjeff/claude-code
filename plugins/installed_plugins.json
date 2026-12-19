@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "plugins": {
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "/home/carlos/.claude/plugins/cache/caveman/caveman/4.0.1",
+        "version": "4.0.1",
+        "installedAt": "2026-11-03T00:23:52.711Z",
+        "lastUpdated": "2026-11-03T00:23:52.711Z",
+        "gitCommitSha": "2e068f735253cce28256744804785f01887d9646",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "haiku"
+  },
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "Bash(bin/rails db:migrate:status*)",
+      "Bash(bin/rails db:version*)",
+      "Bash(bin/rails runner *)",
+      "Bash(bin/rails console *)"
+    ],
+    "deny": [
+      "Read(./config/application.yml)",
+      "Read(./config/storage.yml)",
+      "Read(./config/secrets.yml)",
+      "Read(./config/master.key)",
+      "Read(./config/credentials/*.key)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(git commit*)",
+      "Bash(git push*)",
+      "Bash(git tag*)",
+      "Bash(git remote*)",
+      "Bash(gh pr*)",
+      "Bash(gh repo*)",
+      "Bash(gh release*)",
+      "Bash(gh api*)"
+    ],
+    "ask": [
+      "Bash(bin/rails db:migrate *)",
+      "Bash(bin/rails db:migrate:redo*)",
+      "Bash(bin/rails db:migrate:up*)",
+      "Bash(bin/rails db:migrate:down*)",
+      "Bash(bin/rails db:rollback*)",
+      "Bash(bin/rails db:seed*)",
+      "Bash(bin/rails db:prepare*)",
+      "Bash(bin/rails db:schema:dump*)",
+      "Bash(bin/rails db:drop*)",
+      "Bash(bin/rails db:reset*)",
+      "Bash(bin/rails db:setup*)",
+      "Bash(bin/rails db:schema:load*)",
+      "Bash(bin/rails db:structure:load*)",
+      "Bash(psql *)",
+      "Bash(mysql *)",
+      "Bash(sqlite3 *)",
+      "Bash(bin/rails runner *update*)",
+      "Bash(bin/rails runner *delete*)",
+      "Bash(bin/rails runner *destroy*)",
+      "Bash(bin/rails runner *create*)",
+      "Bash(bin/rails runner *save*)",
+      "Bash(bin/rails runner *insert*)",
+      "Bash(bin/rails runner *upsert*)",
+      "Bash(bin/rails runner *execute*)",
+      "Bash(bin/rails runner *touch*)",
+      "Bash(bin/rails runner *increment*)",
+      "Bash(bin/rails runner *decrement*)",
+      "Bash(bin/rails runner *toggle*)",
+      "Bash(bin/rails runner *truncate*)",
+      "Bash(bin/rails runner *drop*)",
+      "Bash(bin/rails runner *import*)",
+      "Bash(bin/rails runner *.rb*)",
+      "Bash(bin/rails console *update*)",
+      "Bash(bin/rails console *delete*)",
+      "Bash(bin/rails console *destroy*)",
+      "Bash(bin/rails console *create*)",
+      "Bash(bin/rails console *save*)",
+      "Bash(bin/rails console *insert*)",
+      "Bash(bin/rails console *upsert*)",
+      "Bash(bin/rails console *execute*)",
+      "Bash(bin/rails console *touch*)",
+      "Bash(bin/rails console *increment*)",
+      "Bash(bin/rails console *decrement*)",
+      "Bash(bin/rails console *toggle*)",
+      "Bash(bin/rails console *truncate*)",
+      "Bash(bin/rails console *drop*)",
+      "Bash(bin/rails console *import*)",
+      "Bash(bin/rails console *.rb*)",
+      "Bash(bin/rails console)"
+    ]
+  },
+  "model": "sonnet",
+  "enabledPlugins": {
+    "caveman@caveman": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    }
+  },
+  "language": "portuguese",
+  "advisorModel": "opus",
+  "theme": "dark",
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": true,
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  }
+}
